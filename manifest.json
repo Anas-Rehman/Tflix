@@ -1,0 +1,11 @@
+
+{
+  "name": "Rive Embed Provider Pack",
+  "providers": [
+    {
+      "id": "rive",
+      "file": "rive.js"
+    }
+  ]
+
+}
