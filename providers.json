@@ -1,0 +1,11 @@
+
+[
+  {
+    "id": "rive",
+    "name": "Rive",
+    "description": "Rive TMDB movie and TV embed provider",
+    "type": "embed",
+    "movieUrl": "https://watch.rivestream.app/embed?type=movie&id={id}",
+    "tvUrl": "https://watch.rivestream.app/embed?type=tv&id={id}&season={season}&episode={episode}"
+  }
+]

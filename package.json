@@ -1,9 +1,0 @@
-{
-  "name": "my-tv-stream",
-  "version": "1.0.0",
-  "appName": "FlyStream TV",
-  "packageType": "mods",
-  "websiteURL": "https://www.movy.sx",
-  "main": "index.js",
-  "keys": ["MediaPlay", "MediaPause", "MediaPlayPause", "MediaFastForward", "MediaRewind"]
-}
